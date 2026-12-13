@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#f1e6d2" />
+    <title>blogs.sushanttiwari.dev</title>
+    <meta
+      name="description"
+      content="Notes and writing by Sushant Tiwari. First post coming soon."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --paper: #f1e6d2;
+        --ink: #322c25;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+      }
+
+      body {
+        margin: 0;
+        display: grid;
+        place-items: center;
+        padding: 2rem 1.5rem;
+        color: var(--ink);
+        font-family: "Special Elite", "Courier New", Courier, monospace;
+        text-align: center;
+        -webkit-font-smoothing: antialiased;
+
+        /* warm paper: pale centre, aged edges, faint fibre grain */
+        background-color: var(--paper);
+        background-image:
+          radial-gradient(
+            ellipse 120% 100% at 50% 40%,
+            rgba(255, 250, 240, 0.55) 0%,
+            rgba(255, 250, 240, 0) 45%,
+            rgba(120, 88, 44, 0.14) 100%
+          ),
+          repeating-linear-gradient(
+            90deg,
+            rgba(80, 60, 30, 0.025) 0 1px,
+            transparent 1px 3px
+          ),
+          repeating-linear-gradient(
+            0deg,
+            rgba(80, 60, 30, 0.02) 0 1px,
+            transparent 1px 3px
+          );
+      }
+
+      p {
+        margin: 0;
+        max-width: 26ch;
+        font-size: clamp(1.15rem, 2.4vw, 1.55rem);
+        line-height: 1.7;
+        letter-spacing: 0.015em;
+        text-wrap: balance;
+        /* slight ink bleed, as if struck by a worn ribbon */
+        text-shadow: 0 0 0.6px rgba(50, 44, 37, 0.55);
+        animation: settle 1.4s ease-out both;
+      }
+
+      @keyframes settle {
+        from {
+          opacity: 0;
+          filter: blur(0.4px);
+        }
+        to {
+          opacity: 1;
+          filter: blur(0);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        p {
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <p>will write a new one soon...</p>
+  </body>
+</html>
