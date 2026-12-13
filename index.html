@@ -16,76 +16,15 @@
       href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap"
       rel="stylesheet"
     />
+    <!-- guard against a white flash before theme.css lands -->
     <style>
-      :root {
-        --paper: #f1e6d2;
-        --ink: #322c25;
-      }
-
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
-      }
-
-      html,
-      body {
-        height: 100%;
-      }
-
-      body {
-        margin: 0;
-        display: grid;
-        place-items: center;
-        padding: 2rem 1.5rem;
-        color: var(--ink);
-        font-family: "Special Elite", "Courier New", Courier, monospace;
-        text-align: center;
-        -webkit-font-smoothing: antialiased;
-
-        /* warm paper: pale centre, aged edges, fine fibre */
-        background-color: var(--paper);
-        background-image:
-          radial-gradient(
-            ellipse 120% 100% at 50% 42%,
-            rgba(255, 251, 242, 0.5) 0%,
-            rgba(255, 251, 242, 0) 48%,
-            rgba(112, 80, 38, 0.16) 100%
-          ),
-          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23f)' opacity='0.055'/%3E%3C/svg%3E");
-      }
-
-      p {
-        margin: 0;
-        max-width: 26ch;
-        font-size: clamp(1.15rem, 2.4vw, 1.55rem);
-        line-height: 1.7;
-        letter-spacing: 0.015em;
-        text-wrap: balance;
-        /* slight ink bleed, as if struck by a worn ribbon */
-        text-shadow: 0 0 0.6px rgba(50, 44, 37, 0.55);
-        animation: settle 1.4s ease-out both;
-      }
-
-      @keyframes settle {
-        from {
-          opacity: 0;
-          filter: blur(0.4px);
-        }
-        to {
-          opacity: 1;
-          filter: blur(0);
-        }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        p {
-          animation: none;
-        }
+      html {
+        background: #f1e6d2;
       }
     </style>
+    <link rel="stylesheet" href="/theme.css" />
   </head>
-  <body>
+  <body class="placeholder">
     <p>will write a new one soon...</p>
   </body>
 </html>
