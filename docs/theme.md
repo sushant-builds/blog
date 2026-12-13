@@ -184,13 +184,18 @@ Plain, lowercase, unhurried. Write like a note left on a desk.
 /
 ├── index.html          # placeholder now, index list later
 ├── theme.css           # all styles, shared by every page
-├── theme.md            # this file
 ├── .nojekyll           # keep Pages from running Jekyll
 ├── CNAME               # blogs.sushanttiwari.dev (do not edit)
+├── docs/
+│   └── theme.md        # this file — documentation, never linked from a page
 └── posts/
     └── <slug>/
         └── index.html  # /posts/<slug>/
 ```
+
+`docs/theme.md` is served at `/docs/theme.md` because Pages publishes the whole
+branch, but no page links to it. It is documentation, not content: keep it out of
+navigation, out of `index.html`, and out of any future sitemap.
 
 - Post slug: lowercase, hyphens, no dates in the slug.
 - Post URL: `https://blogs.sushanttiwari.dev/posts/<slug>/`
