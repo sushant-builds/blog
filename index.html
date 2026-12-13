@@ -43,25 +43,16 @@
         text-align: center;
         -webkit-font-smoothing: antialiased;
 
-        /* warm paper: pale centre, aged edges, faint fibre grain */
+        /* warm paper: pale centre, aged edges, fine fibre */
         background-color: var(--paper);
         background-image:
           radial-gradient(
-            ellipse 120% 100% at 50% 40%,
-            rgba(255, 250, 240, 0.55) 0%,
-            rgba(255, 250, 240, 0) 45%,
-            rgba(120, 88, 44, 0.14) 100%
+            ellipse 120% 100% at 50% 42%,
+            rgba(255, 251, 242, 0.5) 0%,
+            rgba(255, 251, 242, 0) 48%,
+            rgba(112, 80, 38, 0.16) 100%
           ),
-          repeating-linear-gradient(
-            90deg,
-            rgba(80, 60, 30, 0.025) 0 1px,
-            transparent 1px 3px
-          ),
-          repeating-linear-gradient(
-            0deg,
-            rgba(80, 60, 30, 0.02) 0 1px,
-            transparent 1px 3px
-          );
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23f)' opacity='0.055'/%3E%3C/svg%3E");
       }
 
       p {
